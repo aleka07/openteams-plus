@@ -2,6 +2,8 @@
 
 A self-hosted collaboration suite with unified authentication.
 
+> **Status note:** In this fork, the [`recording/`](recording/) automatic multitrack meeting-recording module (Prosody Lua hooks, Jibri/Jitsi Multitrack Recorder alignment, retention/health crons, Docker Compose overlay) is the implemented and verified component; the full unified-LDAP collaboration suite below remains upstream roadmap/WIP.
+
 ## Services
 
 | Service | Description | Local URL |
